@@ -5,4 +5,6 @@ Blurred colour fields on warm paper, film grain in the shadows, app names in Bod
 
 The widget loads these files by their raw GitHub address, so keep the file names. A new design gets new names (`-v2`).
 
-Bodoni Moda is used under the SIL Open Font License; see `OFL-BodoniModa.txt`.
+`-v1` is the pastel set (Bodoni Moda); `-v2` is the red poster set (Anton).
+
+Bodoni Moda and Anton are used under the SIL Open Font License; see `OFL-BodoniModa.txt` and `OFL-Anton.txt`.
